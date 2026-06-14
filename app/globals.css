@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: Didot, "Bodoni 72", "Bodoni MT", Baskerville, Georgia, serif;
+  --background: 42 38% 96%;
+  --foreground: 26 18% 10%;
+  --card: 42 34% 98%;
+  --card-foreground: 26 18% 10%;
+  --popover: 42 34% 98%;
+  --popover-foreground: 26 18% 10%;
+  --primary: 38 44% 58%;
+  --primary-foreground: 30 20% 8%;
+  --secondary: 94 12% 28%;
+  --secondary-foreground: 40 33% 94%;
+  --muted: 42 20% 88%;
+  --muted-foreground: 31 12% 38%;
+  --accent: 350 35% 29%;
+  --accent-foreground: 40 33% 94%;
+  --destructive: 0 70% 45%;
+  --destructive-foreground: 40 33% 96%;
+  --border: 39 20% 78%;
+  --input: 39 20% 78%;
+  --ring: 38 44% 58%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "kern";
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-synthesis-weight: none;
+}
+
+::selection {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+}
+
+.royal-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.royal-rule {
+  background:
+    linear-gradient(90deg, transparent, rgba(199, 164, 98, 0.72), transparent);
+  height: 1px;
+}
